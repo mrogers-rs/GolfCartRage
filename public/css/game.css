@@ -48,5 +48,8 @@ h1{margin:0;font-weight:700;font-size:clamp(40px,8vw,82px);line-height:.8;color:
 #load{position:fixed;inset:0;z-index:9;background:linear-gradient(#8cc6e8,#ffe0a3 70%,#d9a86c);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;text-align:center;transition:opacity .5s}#load.off{opacity:0;pointer-events:none}#loadt{font-weight:700;font-size:19px;margin:0;min-height:2.6em;max-width:22em}
 @media (max-width:760px){#street{display:none}#mini{width:120px;height:120px}.tl{width:52vw}#goalbox,#sportbox{font-size:13px}#goalbox b,#sportbox>b{font-size:15px}#cash{font-size:24px}#clock{font-size:32px}.tc{top:calc(112px + var(--st))}#note{top:calc(160px + var(--st))}#talk p{font-size:16px}#legend{grid-template-columns:auto;font-size:12px}}
 @media (prefers-reduced-motion:reduce){#clock.hot,#heat.blink svg.on,.low{animation:none}}
-body.sport .bl,body.sport .br,body.sport #radio,body.sport #keys,body.sport #thop,body.sport #trage,body.sport #heat,body.sport #bmap,body.sport #fines,body.sport #brk{display:none!important}
+body.sport .bl,body.sport .br,body.sport #radio,body.sport #keys,body.sport #thop,body.sport #heat,body.sport #bmap,body.sport #fines,body.sport #brk{display:none!important}
 body.talking .bl,body.talking .br,body.talking .tl,body.talking #keys,body.talking #combo,body.talking #ctrl{display:none!important}
+body.sport #trage{display:none}body[data-sport=tennis] #trage,body[data-sport=pickle] #trage,body[data-sport=poker] #trage{display:block}
+body.sport #note{top:auto;bottom:calc(25% + var(--sb))}body.sport #sportbox{width:max-content;max-width:min(400px,58vw)}body.touch.sport #note{bottom:calc(230px + var(--sb))}
+.pk{display:flex;flex-wrap:wrap;gap:4px 10px;margin:3px 0}.pk .out{opacity:.4}.pk .on{text-decoration:underline 3px var(--grass)}

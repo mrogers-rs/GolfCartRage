@@ -46,10 +46,17 @@ It takes the drive-anywhere, do-errands, cause-trouble shape of early-2000s open
 | 13 | Biased | Mort Applebaum | Win at lawn bowling |
 | 14 | Deputized, Sort Of | Captain Walt | Outlast the whole Posse |
 | 15 | Grand Theft Gladys | Gladys Moreau | Stop the golden cart before the ballpark |
+| + | Weed ’Em and Reap | Gladys Moreau | Get your yard under the HOA weed limit while she watches |
+| + | Something in the Water | Bunny Albright | Skim and scrub the Lakes pool before water aerobics |
+| + | Meat and Greet | Harold Lindqvist | Grill ten plates for five friends who all want it different |
 
 ## Around town
 
-- **Games any time:** tennis, pickleball, lawn bowling, swimming, billiards at the community center, and closest to the pin.
+- **Tennis and pickleball** use real court sizes, ball speeds, spin, bounce and net height, with real scoring: serves and faults, deuce, side-outs, the two-bounce rule and the kitchen.
+- **Golf** is played tee to cup on the mapped holes, with eleven clubs, lies, wind, curve, water, out of bounds and greens that break. Three holes at the Lakes, three at the Vistas, or closest to the pin.
+- **Also any time:** lawn bowling, swimming, and billiards at the community center.
+- **Poker with the old dudes:** no-limit Hold’em against Mort, Earl and Big Sal at the community center, $50 buy-in, cash out any time.
+- **Carts to steal:** thousands parked in driveways, club lots and beside tees, in six models, plus any you can catch in traffic.
 - **Charlie's** at the Lakes clubhouse and the **Links Grill** at the Vistas both refill your Rage.
 - **Cart lots** sell nine carts. The tenth has to be won.
 - **Gas stops** fill up, charge up and tape up your cart.

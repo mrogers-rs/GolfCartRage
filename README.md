@@ -18,11 +18,13 @@ To deploy on Cloudflare Pages, leave the build command empty and set the output 
 |---|---|
 | W A S D or arrows | Drive or walk |
 | Space | Brake and slide; swing in games |
-| Shift | Rage boost |
+| Shift | Rage boost; run when on foot |
 | E | Talk, toss, fill up, play |
-| F | Hop out, hop in, borrow a cart |
+| F | Hop out, hop in, steal a cart |
 | H / C / R / M | Horn, camera, radio, map |
 | Esc | Pause |
+
+In tennis and pickleball, Space is topspin, E is a slice, drop or dink, and Shift is a lob. In golf, press Space to start the swing, again for power and again for contact; W and S change club.
 
 Phones get on-screen controls. Gamepads work too.
 
@@ -32,8 +34,13 @@ Phones get on-screen controls. Gamepads work too.
 |---|---|
 | `world.js` | Map data, ground types, heights, streets, routes, collisions. No rendering |
 | `actors.js` | Cart physics, walking, traffic, residents, HOA and Posse. No rendering |
-| `missions.js`, `story.js` | The fifteen errands, the cast and their portraits |
-| `sports.js` | Golf, tennis, pickleball, bowls, billiards, swimming, repairs |
+| `missions.js`, `story.js` | The eighteen errands, the cast and their portraits |
+| `courts.js` | Tennis and pickleball: ball flight, net, lines, scoring, opponent |
+| `links.js` | Golf: clubs, ball flight, lies, greens, scoring |
+| `athlete.js` | Body rig for swings, strokes and running |
+| `chores.js` | Pool cleaning, the grill, weeding |
+| `cards.js` | Texas Hold’em: rules, hand ranks, side pots, opponents |
+| `sports.js` | Bowls, billiards, swimming, repairs |
 | `ground.js`, `town.js`, `venues.js`, `vehicles.js`, `people.js`, `sky.js` | Drawing |
 | `main.js` | Screens, input, camera, rules, saving |
 
