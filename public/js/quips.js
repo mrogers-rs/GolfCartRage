@@ -1,0 +1,14 @@
+/* Nobody in this town is under 70 and nobody is sorry. */
+export const QUIPS = {
+  idle: ["You're idling. I can smell it.", 'That cart come with a driver?', "My grandson parks better. He's four.", "If you're lost, stay lost.", "Speed limit's fifteen, Andretti.", 'Is that thing registered with the HOA?', 'Nice cart. Shame about the operator.', 'I left the oven on for this conversation?', "I've had hips replaced faster than you move.", 'Back in Minnesota we used turn signals.', 'My cataracts saw that. Both of them.'],
+  greet: ["Whatever you're selling, no.", "You're blocking my sun.", 'Did you RSVP?', "Walk faster. You're depressing me.", "It's a dry heat. So am I.", "I'm not deaf. I'm ignoring you.", 'Do you golf, or just dress like that?', "I'd shake your hand but I know where it's been.", "I've outlived two dermatologists.", 'Those shoes are orthopedic. Admit it.'],
+  scare: ['FORE!', 'Sidewalk! SIDEWALK!', 'I have a new knee!', 'Slow down, Speedo!', 'I can still sue!', 'Eyes on the road, hot rod!', 'Not before lunch!', "I'm on blood thinners!", 'Use your mirrors!'],
+  hit: ['My GOOD hip!', "That's a lawsuit!", 'WHOOPSIE DAISY!', 'Tell Harold he was RIGHT!', 'I JUST had these dry-cleaned!', 'Oh, for Pete\'s sake!', 'MY VISOR!'],
+  up: ["I've had worse at the buffet.", "I'm fine. YOU'RE going to need a lawyer.", 'I survived disco. Try harder.', "Titanium, sweetheart. Didn't feel a thing.", "That's going in the newsletter.", 'In my day we hit people UPHILL.', "I'm telling your mother. I know her.", 'You drive like my ex-husband. He is also in a ditch.', 'Again! No, wait. Not again.'],
+  stolen: ["Take it. The battery's shot.", "That's a RENTAL!", 'My lozenges are in there!', "I know your face! I'll forget it, but I know it!", 'It pulls to the left, you deserve each other!'],
+  hoa: ["That's a WRITE-UP!", 'Your trash cans were out until NOON.', 'Is that beige? That is NOT our beige.', 'Two flamingos maximum. TWO.', 'I saw that. I see everything. I am retired.', 'Section four, paragraph nine!'],
+  posse: ['Westbrook Posse! Pull over, hon!', "We're volunteers, but we're COMMITTED!", 'Unit two, I have a visual and a cramp!', "I left Bingo for this!", 'Stop! My blood pressure can only take one siren!', "I've got four-wheel drive and nowhere to be!", 'Ten-four! Or is it four-ten?'],
+  fare: ['Step on it, I took my water pill.', "Don't talk to me until I've had my prune juice.", 'My cat drives better.', "I tip in butterscotch. Don't push it.", 'Take the shortcut! There is always a shortcut!', 'I had a wreck in this exact seat. 1987.', "If I'm late, I'm haunting you."],
+  whee: ['WHEEEE!', 'AGAIN! DO IT AGAIN!', 'My dentures!', 'I felt that in my pacemaker!', "NOW we're driving!"],
+  slow: ['Are we parked?', "I'm aging back here.", 'I can hear my meter running out. ALL of them.'],
+};

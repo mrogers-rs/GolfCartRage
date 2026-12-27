@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Golf Cart Rage</title>
+<meta name="claude:search" content="Golf Cart Rage: an open-world 3D golf cart game set in a sassy Arizona retirement village. Missions, mini-games, the HOA and the Posse.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1d6b38">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body data-mode="load">
+<canvas id="view"></canvas>
+<canvas id="lines"></canvas>
+<div id="bubs" aria-hidden="true"></div>
+
+<div id="hud" class="play">
+  <div class="tl"><div id="goalbox" hidden><b id="mname"></b><span id="obj"></span></div><div id="load2" class="meter2" hidden><span></span><div class="bar"><i></i></div></div><div id="sportbox" hidden></div></div>
+  <div class="tc"><div id="clock" hidden></div><div id="boss" class="bar" hidden><i></i></div></div>
+  <div class="tr"><div class="btns"><button id="bmap" class="ico" aria-label="Map">🗺</button><button id="bpause" class="ico" aria-label="Pause">II</button></div><div id="cash">$0</div><div id="heat" aria-label="Posse alert level"></div><div id="fines" hidden></div></div>
+  <div class="bl"><canvas id="mini" width="300" height="300"></canvas><div id="street"></div></div>
+  <div class="br"><div id="spd"><b>0</b><span>mph</span></div><div class="g"><label>Rage</label><div class="bar rage"><i id="ragebar"></i></div></div><div class="g"><label id="fuell">Gas</label><div class="bar fuel"><i id="fuelbar"></i></div></div><div class="g"><label>Cart</label><div class="bar wear"><i id="wearbar"></i></div></div></div>
+  <div id="ctx" hidden><kbd>E</kbd><span></span></div>
+  <div id="meter" hidden><span></span><div class="mb"><i class="sw"></i><i class="ptr"></i></div></div>
+  <div id="combo"></div>
+</div>
+
+<div id="ctrl" class="play">
+  <div id="pad" aria-label="Steering"><i>◀</i><div id="knob"></div><i>▶</i><span>Steer</span></div>
+  <div class="pcol mid"><button id="tact" class="pedal sm">E</button><button id="thop" class="pedal sm">Hop out</button></div>
+  <div class="pedals"><button id="trage" class="pedal rnd">RAGE</button><div class="pcol"><button id="brk" class="pedal">Brake</button><button id="gas" class="pedal">Gas</button></div></div>
+</div>
+
+<div id="pop" aria-live="polite"></div>
+<div id="note" role="status"></div>
+<div id="radio" hidden><div class="pic"></div><div><b></b><p></p></div></div>
+<div id="keys" class="play"></div>
+<div id="talk" hidden><div class="pic"></div><div class="tx"><b></b><p></p><small></small></div></div>
+<div id="card" hidden><div></div></div>
+
+<section id="menu" aria-label="Title screen">
+  <header><h1>Golf Cart<br><b>Rage</b></h1><p class="sub">Westbrook Village, Arizona. Speed limit 15. Average age 77. Patience zero.</p></header>
+  <div class="mbtn"><button id="go" class="btn">Drive</button><button id="how" class="btn alt">How to play</button><button id="mset" class="btn alt">Settings</button></div>
+  <footer id="credit"></footer>
+</section>
+
+<div id="big" hidden><canvas id="bigmap"></canvas><div class="mtop"><b>Westbrook Village and P83</b><div><button id="mz" class="btn alt">Zoom</button><button id="mx" class="btn">Close</button></div></div><div id="legend"></div></div>
+<div id="over" class="modal" hidden><div class="sheet" role="dialog" aria-modal="true"></div></div>
+<div id="load"><h1>Golf Cart<br><b>Rage</b></h1><p id="loadt">Unfolding the map…</p></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
